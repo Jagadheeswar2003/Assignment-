@@ -41,8 +41,6 @@ https://github.com/IBM/telco-customer-churn-on-icp4d
 
 Direct CSV: https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv
 
-SHA-256: `16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91`.
-Downloaded 18 December 2026; original data unchanged. IBM's code-pattern repository is Apache-2.0 licensed; retain its provenance and review applicable dataset terms before public redistribution. Confirm the dataset was not used in earlier module exercises.
 
 ## Measured results
 
