@@ -75,24 +75,5 @@ requirements.txt       dependencies
 - KNN is expensive and is disabled for >12,000 rows in the UI unless deselected; high-cardinality categories also increase cost.
 - Threshold 0.5 is illustrative; evaluate threshold/calibration and retention economics separately on fresh data.
 - Use only data you are permitted to process; no external prediction service or persistence is built into the app.
+ADME and the report, validate links and complete all commits before the deadline. If applicable, document each contributor's work and preserve individual commit histories; do not rewrite dates.
 
-## Repository and video
-
-Repository URL: **[REPLACE WITH YOUR GITHUB REPOSITORY URL]**
-
-Video demo URL: **[REPLACE WITH YOUR RECORDED VIDEO URL]**
-
-Create a new repository on your GitHub account, then from this folder run:
-
-```bash
-git init
-git add .
-git commit -m "Add adaptive data cleaning research prototype"
-git branch -M main
-git remote add origin YOUR_REPOSITORY_URL
-git push -u origin main
-```
-
-Replace both placeholders in this README and the report, validate links and complete all commits before the deadline. If applicable, document each contributor's work and preserve individual commit histories; do not rewrite dates.
-
-For the optional programmatic UI smoke test run `python tests/smoke_app.py` from the project root. For application screenshots open the local Streamlit dashboard and capture the Data quality and Experiment results tabs, especially the holdout comparison.
