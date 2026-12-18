@@ -8,15 +8,12 @@ Does selecting a cleaning strategy by stratified cross-validation improve held-o
 
 ## Quick start (Windows PowerShell)
 
-Install Python 3.11 or 3.12. Open this folder in VS Code and run:
-
 ```powershell
 py -3.12 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m streamlit run app.py --browser.gatherUsageStats false
+.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-On Linux/macOS use `python3 -m venv .venv` and `.venv/bin/python` instead. If the browser is not opened automatically, visit http://localhost:8501.
 
 1. Use the bundled dataset or upload your own binary-classification CSV.
 2. Choose the target, the positive class and ID/leakage columns to exclude.
