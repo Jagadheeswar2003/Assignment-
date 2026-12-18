@@ -1,0 +1,8 @@
+Streamlit AppTest (18 December 2026)
+Initial exceptions: 0
+Initial metrics: Usable rows 7,043; Predictors 19; Missing feature cells 11; Positive class 26.5%
+Run exceptions: []
+Success: Selected by validation ROC-AUC: KNN + clipping
+Result metrics: Selected holdout ROC-AUC 0.8419; Selected holdout F1 0.6032; Remaining missing cells 0
+Dataframes: 6
+Live browser screenshots were not captured. This is a programmatic test output summary, not a browser screenshot.

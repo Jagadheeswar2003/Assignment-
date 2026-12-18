@@ -1,0 +1,44 @@
+{
+  "source_rows": 7043,
+  "source_columns": 21,
+  "churn_count": 1869,
+  "rows": 7043,
+  "duplicates": 0,
+  "missing_targets": 0,
+  "positive": "Yes",
+  "negative": "No",
+  "natural": {
+    "selected": "KNN + clipping",
+    "train_n": 5634,
+    "test_n": 1409,
+    "missing_before": 11,
+    "missing_after": 0,
+    "confusion_matrix": [
+      [
+        925,
+        110
+      ],
+      [
+        165,
+        209
+      ]
+    ]
+  },
+  "stress": {
+    "selected": "KNN + clipping",
+    "train_n": 5634,
+    "test_n": 1409,
+    "missing_before": 13262,
+    "missing_after": 0,
+    "confusion_matrix": [
+      [
+        910,
+        125
+      ],
+      [
+        188,
+        186
+      ]
+    ]
+  }
+}

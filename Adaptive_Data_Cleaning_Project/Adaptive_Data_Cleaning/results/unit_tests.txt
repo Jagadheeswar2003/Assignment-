@@ -1,0 +1,9 @@
+test_clipping ... ok
+test_fit_only_statistics ... ok
+test_normalization ... ok
+test_optimization ... ok
+test_prepare ... ok
+test_unseen_categories ... ok
+
+Ran 6 tests
+OK

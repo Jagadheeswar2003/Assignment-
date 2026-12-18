@@ -1,0 +1,513 @@
+customerID,tenure,MonthlyCharges,TotalCharges,Contract,TechSupport,InternetService,PaymentMethod,Churn
+TEST-0001,7.0,90.19,631.33,,No,Fiber optic,Bank transfer,Yes
+TEST-0002,56.0,111.75,6258.0,Month-to-month,No,DSL,Credit card,No
+TEST-0003,48.0,,3378.72,Month-to-month,No,None,Bank transfer,No
+TEST-0004,32.0,49.78,1592.96,Month-to-month,Yes,Fiber optic,Bank transfer,No
+TEST-0005,,48.67,1557.44,One year,,DSL,,Yes
+TEST-0006,62.0,99.6,6175.2,Month-to-month,Yes,Fiber optic,Credit card,Yes
+TEST-0007,7.0,106.66,746.62,Month-to-month,Yes,DSL,Electronic check,No
+TEST-0008,51.0,35.53,1812.03,Two year,Yes,None,Credit card,No
+TEST-0009,,1316.6,474.9,Month-to-month,No,None,Electronic check,Yes
+TEST-0010,7.0,84.44,591.08,Month-to-month,Yes,None,Bank transfer,Yes
+TEST-0011,38.0,39.62,1505.56,One year,No,DSL,Electronic check,No
+TEST-0012,71.0,107.47,7630.37,Month-to-month,No,DSL,Credit card,Yes
+TEST-0013,53.0,1560.3,2969.59,Month-to-month,No,DSL,,Yes
+TEST-0014,55.0,39.39,,Month-to-month,Yes,DSL,Bank transfer,Yes
+TEST-0015,52.0,117.1,6089.2,Two year,No,DSL,Bank transfer,Yes
+TEST-0016,57.0,41.55,2368.35,Month-to-month,Yes,DSL,,No
+TEST-0017,37.0,53.47,1978.39,Month-to-month,No,None,Credit card,Yes
+TEST-0018,,40.36,403.6,Month-to-month,Yes,DSL,Electronic check,Yes
+TEST-0019,61.0,36.55,,Month-to-month,No,DSL,Bank transfer,No
+TEST-0020,33.0,27.11,9946.3,One year,No,Fiber optic,Credit card,No
+TEST-0021,37.0,30.54,1129.98,,Yes,Fiber optic,Bank transfer,Yes
+TEST-0022,27.0,42.46,1146.42,One year,No,Fiber optic,Bank transfer,No
+TEST-0023,14.0,30.34,424.76,One year,No,Fiber optic,Credit card,No
+TEST-0024,67.0,84.11,5635.37,Two year,No,None,Bank transfer,No
+TEST-0025,57.0,93.07,5304.99,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0026,47.0,64.36,3024.92,Two year,No,Fiber optic,Credit card,Yes
+TEST-0027,29.0,56.8,1647.2,One year,No,Fiber optic,Electronic check,No
+TEST-0028,60.0,75.45,4527.0,Month-to-month,No,Fiber optic,Electronic check,No
+TEST-0029,40.0,112.5,4500.0,One year,Yes,DSL,Credit card,No
+TEST-0030,32.0,110.11,3523.52,Two year,,Fiber optic,Credit card,Yes
+TEST-0031,33.0,,968.55,Month-to-month,,DSL,Electronic check,No
+TEST-0032,,,733.55,Two year,No,Fiber optic,Electronic check,No
+TEST-0033,7.0,48.67,340.69,Month-to-month,,DSL,Bank transfer,Yes
+TEST-0034,40.0,49.94,1997.6,One year,Yes,DSL,,Yes
+TEST-0035,64.0,82.12,5255.68,Two year,Yes,DSL,Electronic check,No
+TEST-0036,5.0,66.63,333.15,,Yes,Fiber optic,Credit card,Yes
+TEST-0037,62.0,29.93,1855.66,Two year,No,DSL,Electronic check,No
+TEST-0038,,62.36,3741.6,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0039,20.0,77.38,1547.6,One year,No,None,Bank transfer,Yes
+TEST-0040,46.0,35.17,1617.82,One year,No,,Bank transfer,No
+TEST-0041,12.0,108.35,1300.2,,No,Fiber optic,Credit card,Yes
+TEST-0042,55.0,30.2,1661.0,,Yes,DSL,,No
+TEST-0043,51.0,117.48,5991.48,Month-to-month,No,DSL,Bank transfer,Yes
+TEST-0044,26.0,34.91,907.66,Month-to-month,No,Fiber optic,Credit card,Yes
+TEST-0045,5.0,109.36,546.8,Month-to-month,No,None,Credit card,Yes
+TEST-0046,70.0,115.27,8068.9,Month-to-month,No,DSL,Bank transfer,Yes
+TEST-0047,33.0,122.96,4057.68,Month-to-month,No,Fiber optic,Credit card,No
+TEST-0048,65.0,105.2,6838.0,Month-to-month,No,DSL,,Yes
+TEST-0049,49.0,102.95,5044.55,One year,Yes,Fiber optic,Credit card,No
+TEST-0050,57.0,89.25,51872.5,One year,No,Fiber optic,Bank transfer,Yes
+TEST-0051,55.0,102.9,5659.5,,No,Fiber optic,Electronic check,No
+TEST-0052,,38.46,576.9,Month-to-month,No,,Electronic check,Yes
+TEST-0053,27.0,78.61,2122.47,,Yes,DSL,Electronic check,No
+TEST-0054,34.0,76.42,2598.28,One year,No,Fiber optic,Credit card,No
+TEST-0055,36.0,110.76,3987.36,Month-to-month,Yes,Fiber optic,,Yes
+TEST-0056,4.0,71.28,285.12,Month-to-month,Yes,Fiber optic,,No
+TEST-0057,40.0,63.51,2540.4,One year,No,DSL,Electronic check,Yes
+TEST-0058,12.0,88.96,1067.52,Month-to-month,Yes,Fiber optic,Bank transfer,Yes
+TEST-0059,54.0,51.65,2789.1,,No,Fiber optic,Bank transfer,No
+TEST-0060,50.0,38.98,1949.0,Two year,,DSL,Credit card,Yes
+TEST-0061,67.0,72.79,4876.93,Month-to-month,No,DSL,Credit card,No
+TEST-0062,54.0,1666.9,3601.26,Month-to-month,Yes,Fiber optic,Credit card,No
+TEST-0063,27.0,48.26,1303.02,Two year,No,Fiber optic,Electronic check,No
+TEST-0064,70.0,61.75,4322.5,One year,No,DSL,Electronic check,No
+TEST-0065,30.0,61.64,1849.2,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0066,24.0,57.75,1386.0,Two year,Yes,Fiber optic,Credit card,No
+TEST-0067,66.0,62.95,4154.7,Two year,No,Fiber optic,Bank transfer,Yes
+TEST-0068,27.0,93.57,2526.39,,No,Fiber optic,Bank transfer,Yes
+TEST-0069,6.0,54.69,328.14,One year,Yes,Fiber optic,Electronic check,No
+TEST-0070,34.0,119.89,4076.26,Month-to-month,Yes,Fiber optic,Electronic check,No
+TEST-0071,,116.63,6764.54,Month-to-month,No,None,Bank transfer,Yes
+TEST-0072,14.0,73.09,1023.26,One year,No,,,Yes
+TEST-0073,34.0,57.84,1966.56,Month-to-month,No,Fiber optic,,No
+TEST-0074,10.0,78.54,785.4,One year,Yes,Fiber optic,Bank transfer,No
+TEST-0075,50.0,109.86,,Two year,No,Fiber optic,Bank transfer,No
+TEST-0076,35.0,90.26,3159.1,Month-to-month,Yes,DSL,Bank transfer,No
+TEST-0077,24.0,105.44,2530.56,One year,No,Fiber optic,Electronic check,No
+TEST-0078,17.0,78.27,1330.59,,No,Fiber optic,Electronic check,No
+TEST-0079,41.0,88.29,37198.9,Two year,No,None,,Yes
+TEST-0080,49.0,,2637.18,,No,Fiber optic,Electronic check,No
+TEST-0081,68.0,98.49,6697.32,One year,Yes,Fiber optic,Electronic check,Yes
+TEST-0082,32.0,45.24,1447.68,One year,No,None,,No
+TEST-0083,12.0,94.48,1133.76,Month-to-month,No,Fiber optic,Electronic check,Yes
+TEST-0084,60.0,111.07,6664.2,One year,,DSL,,Yes
+TEST-0085,46.0,38.21,1757.66,One year,Yes,DSL,,Yes
+TEST-0086,51.0,86.44,4408.44,One year,Yes,DSL,Credit card,No
+TEST-0087,1080.0,34.51,276.08,One year,No,DSL,Electronic check,Yes
+TEST-0088,23.0,97.57,2244.11,Two year,No,Fiber optic,Electronic check,Yes
+TEST-0089,56.0,33.45,,Month-to-month,Yes,Fiber optic,Credit card,No
+TEST-0090,60.0,118.59,7115.4,Month-to-month,No,Fiber optic,Electronic check,Yes
+TEST-0091,32.0,38.74,1239.68,Month-to-month,No,DSL,,No
+TEST-0092,58.0,120.89,7011.62,One year,Yes,Fiber optic,Electronic check,No
+TEST-0093,61.0,105.09,6410.49,Month-to-month,No,DSL,Electronic check,No
+TEST-0094,28.0,,2362.36,Month-to-month,No,,Bank transfer,Yes
+TEST-0095,65.0,,6711.9,Month-to-month,Yes,DSL,Credit card,Yes
+TEST-0096,,104.51,2194.71,Two year,Yes,Fiber optic,Electronic check,No
+TEST-0097,,119.6,2152.8,Month-to-month,No,DSL,,Yes
+TEST-0098,50.0,50.34,2517.0,One year,No,Fiber optic,Electronic check,No
+TEST-0099,46.0,84.01,3864.46,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0100,11.0,1345.0,379.5,Two year,No,Fiber optic,Bank transfer,No
+TEST-0101,1600.0,86.62,5197.2,Month-to-month,Yes,DSL,Bank transfer,No
+TEST-0102,15.0,42.13,631.95,Month-to-month,Yes,,Bank transfer,No
+TEST-0103,58.0,81.5,4727.0,Two year,,Fiber optic,Electronic check,No
+TEST-0104,1.0,82.24,82.24,Two year,No,Fiber optic,Bank transfer,No
+TEST-0105,58.0,71.6,4152.8,Month-to-month,Yes,Fiber optic,Electronic check,Yes
+TEST-0106,57.0,,,Month-to-month,No,None,Credit card,Yes
+TEST-0107,57.0,101.39,5779.23,One year,No,,Electronic check,No
+TEST-0108,48.0,104.92,5036.16,Two year,No,DSL,Credit card,Yes
+TEST-0109,34.0,74.22,2523.48,Month-to-month,Yes,DSL,Bank transfer,No
+TEST-0110,1510.0,84.96,4332.96,Month-to-month,No,DSL,Credit card,Yes
+TEST-0111,20.0,118.12,2362.4,One year,Yes,,,No
+TEST-0112,57.0,36.97,2107.29,One year,No,None,Electronic check,No
+TEST-0113,41.0,36.71,1505.11,One year,Yes,None,Bank transfer,No
+TEST-0114,34.0,33.77,1148.18,One year,No,Fiber optic,Credit card,No
+TEST-0115,37.0,90.79,3359.23,Month-to-month,No,Fiber optic,Credit card,Yes
+TEST-0116,41.0,66.86,2741.26,Two year,No,None,Credit card,No
+TEST-0117,3.0,102.43,307.29,Two year,No,None,Electronic check,Yes
+TEST-0118,11.0,92.12,1013.32,One year,No,DSL,Credit card,No
+TEST-0119,18.0,58.36,1050.48,Month-to-month,,Fiber optic,Credit card,No
+TEST-0120,9.0,114.84,1033.56,Month-to-month,No,,,Yes
+TEST-0121,32.0,101.25,3240.0,One year,No,DSL,,No
+TEST-0122,49.0,1520.5,2550.45,Month-to-month,Yes,Fiber optic,Bank transfer,No
+TEST-0123,1480.0,61.42,2948.16,Two year,No,None,Bank transfer,Yes
+TEST-0124,34.0,56.44,1918.96,Month-to-month,Yes,None,Electronic check,No
+TEST-0125,1620.0,40.76,2527.12,One year,Yes,,,No
+TEST-0126,41.0,39.78,1630.98,Two year,,Fiber optic,Credit card,No
+TEST-0127,6.0,118.61,711.66,Month-to-month,Yes,DSL,Electronic check,Yes
+TEST-0128,56.0,68.79,3852.24,Month-to-month,Yes,DSL,,No
+TEST-0129,42.0,63.33,2659.86,One year,Yes,,Bank transfer,No
+TEST-0130,46.0,97.97,4506.62,One year,No,Fiber optic,Credit card,Yes
+TEST-0131,41.0,80.3,3292.3,Month-to-month,No,Fiber optic,Electronic check,Yes
+TEST-0132,40.0,118.61,4744.4,One year,No,Fiber optic,Electronic check,Yes
+TEST-0133,,103.03,721.21,Two year,No,Fiber optic,Electronic check,No
+TEST-0134,,72.94,2990.54,Month-to-month,Yes,,Electronic check,No
+TEST-0135,58.0,62.64,3633.12,Month-to-month,Yes,DSL,Electronic check,No
+TEST-0136,22.0,,,,No,DSL,Bank transfer,Yes
+TEST-0137,44.0,96.78,4258.32,Month-to-month,,DSL,Bank transfer,Yes
+TEST-0138,,120.12,360.36,Month-to-month,,DSL,Credit card,Yes
+TEST-0139,26.0,36.85,958.1,Month-to-month,Yes,,Credit card,No
+TEST-0140,32.0,110.05,3521.6,One year,No,Fiber optic,Bank transfer,Yes
+TEST-0141,71.0,88.71,6298.41,Month-to-month,Yes,DSL,Bank transfer,No
+TEST-0142,16.0,,595.04,,Yes,Fiber optic,Electronic check,No
+TEST-0143,20.0,83.83,,Month-to-month,No,Fiber optic,,Yes
+TEST-0144,,93.61,2808.3,,No,DSL,Electronic check,No
+TEST-0145,72.0,,1888.56,One year,Yes,DSL,Electronic check,No
+TEST-0146,62.0,70.43,4366.66,Two year,No,DSL,Credit card,No
+TEST-0147,3.0,107.54,,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0148,17.0,54.54,927.18,Month-to-month,Yes,,Electronic check,No
+TEST-0149,60.0,70.85,4251.0,Month-to-month,No,DSL,Electronic check,No
+TEST-0150,5.0,69.23,346.15,Month-to-month,No,DSL,Electronic check,No
+TEST-0151,,55.19,3421.78,Month-to-month,No,Fiber optic,Credit card,No
+TEST-0152,21.0,116.84,2453.64,Month-to-month,,DSL,Bank transfer,Yes
+TEST-0153,67.0,103.13,6909.71,Month-to-month,Yes,Fiber optic,Electronic check,No
+TEST-0154,22.0,36.06,793.32,Month-to-month,No,DSL,Electronic check,No
+TEST-0155,32.0,124.7,3990.4,Two year,,Fiber optic,Electronic check,Yes
+TEST-0156,48.0,,,One year,,Fiber optic,,No
+TEST-0157,,53.39,533.9,Month-to-month,Yes,Fiber optic,Electronic check,Yes
+TEST-0158,,108.69,,Month-to-month,No,DSL,,Yes
+TEST-0159,37.0,35.64,1318.68,Month-to-month,Yes,Fiber optic,,Yes
+TEST-0160,57.0,,7119.87,Month-to-month,Yes,None,Credit card,Yes
+TEST-0161,72.0,91.57,6593.04,One year,Yes,DSL,Bank transfer,No
+TEST-0162,48.0,90.01,4320.48,Two year,Yes,,Credit card,No
+TEST-0163,30.0,34.04,1021.2,Two year,Yes,None,Electronic check,No
+TEST-0164,30.0,114.7,3441.0,,Yes,Fiber optic,Credit card,Yes
+TEST-0165,31.0,27.9,864.9,Two year,No,DSL,Electronic check,No
+TEST-0166,59.0,49.08,2895.72,Two year,Yes,DSL,Bank transfer,No
+TEST-0167,,39.3,,Month-to-month,No,Fiber optic,Electronic check,No
+TEST-0168,13.0,102.68,1334.84,Month-to-month,No,Fiber optic,Electronic check,Yes
+TEST-0169,,44.82,1120.5,Month-to-month,Yes,Fiber optic,Bank transfer,No
+TEST-0170,2.0,116.06,232.12,One year,Yes,None,Credit card,Yes
+TEST-0171,8.0,90.63,725.04,Month-to-month,Yes,Fiber optic,Electronic check,Yes
+TEST-0172,7.0,28.62,200.34,Two year,No,DSL,Bank transfer,No
+TEST-0173,56.0,25.54,1430.24,,No,Fiber optic,Electronic check,No
+TEST-0174,53.0,30.17,1599.01,Month-to-month,,DSL,Bank transfer,No
+TEST-0175,51.0,85.59,4365.09,Month-to-month,No,DSL,Bank transfer,No
+TEST-0176,,2051.5,3575.1,Month-to-month,,DSL,Credit card,Yes
+TEST-0177,52.0,48.86,2540.72,Month-to-month,No,DSL,Credit card,No
+TEST-0178,12.0,109.94,1319.28,Two year,,Fiber optic,Credit card,No
+TEST-0179,,30.72,1996.8,,Yes,DSL,Credit card,No
+TEST-0180,37.0,,3888.7,One year,No,Fiber optic,Electronic check,Yes
+TEST-0181,68.0,117.78,8009.04,Month-to-month,Yes,Fiber optic,,No
+TEST-0182,11.0,102.21,1124.31,,Yes,Fiber optic,Electronic check,No
+TEST-0183,36.0,94.81,3413.16,Month-to-month,,Fiber optic,Bank transfer,Yes
+TEST-0184,51.0,108.8,5548.8,One year,No,Fiber optic,Electronic check,No
+TEST-0185,,29.02,1044.72,One year,,Fiber optic,Credit card,No
+TEST-0186,,,1490.94,Month-to-month,Yes,,Bank transfer,No
+TEST-0187,12.0,37.49,449.88,Two year,,,Bank transfer,Yes
+TEST-0188,28.0,75.45,2112.6,Month-to-month,No,Fiber optic,Electronic check,Yes
+TEST-0189,18.0,99.52,,Two year,Yes,DSL,Electronic check,Yes
+TEST-0190,22.0,88.0,1936.0,Month-to-month,Yes,DSL,Bank transfer,Yes
+TEST-0191,50.0,,,Month-to-month,No,DSL,Electronic check,No
+TEST-0192,,40.52,1863.92,Two year,No,Fiber optic,Electronic check,No
+TEST-0193,44.0,,4332.24,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0194,27.0,44.3,1196.1,Month-to-month,No,DSL,Bank transfer,No
+TEST-0195,70.0,52.08,3645.6,Month-to-month,No,Fiber optic,,No
+TEST-0196,7.0,95.99,671.93,Month-to-month,No,None,Bank transfer,Yes
+TEST-0197,25.0,123.02,3075.5,One year,Yes,DSL,Electronic check,No
+TEST-0198,,,775.35,Two year,No,None,Electronic check,Yes
+TEST-0199,25.0,,761.25,Two year,Yes,DSL,Electronic check,No
+TEST-0200,70.0,86.63,6064.1,Month-to-month,No,,Electronic check,No
+TEST-0201,27.0,29.24,789.48,Month-to-month,Yes,None,Bank transfer,No
+TEST-0202,66.0,113.41,7485.06,Month-to-month,Yes,,Electronic check,No
+TEST-0203,36.0,1959.6,3454.56,Month-to-month,Yes,,Credit card,Yes
+TEST-0204,51.0,42.31,2157.81,Month-to-month,Yes,None,Bank transfer,No
+TEST-0205,33.0,,1127.61,Two year,No,None,Bank transfer,No
+TEST-0206,20.0,43.35,867.0,Two year,,None,Electronic check,No
+TEST-0207,,123.0,6888.0,,,Fiber optic,Credit card,No
+TEST-0208,,70.86,,Month-to-month,No,DSL,Credit card,Yes
+TEST-0209,19.0,103.41,1964.79,Month-to-month,,,,Yes
+TEST-0210,,88.64,5052.48,Month-to-month,,Fiber optic,Credit card,No
+TEST-0211,19.0,82.24,1562.56,Month-to-month,Yes,Fiber optic,,No
+TEST-0212,52.0,39.51,2054.52,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0213,57.0,119.6,6817.2,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0214,33.0,55.13,1819.29,Month-to-month,No,DSL,Credit card,Yes
+TEST-0215,54.0,82.8,4471.2,Two year,Yes,Fiber optic,Electronic check,No
+TEST-0216,20.0,94.98,1899.6,Month-to-month,Yes,DSL,Credit card,Yes
+TEST-0217,6.0,89.92,539.52,Two year,No,Fiber optic,Bank transfer,Yes
+TEST-0218,,119.06,,Month-to-month,,Fiber optic,Bank transfer,No
+TEST-0219,33.0,39.84,1314.72,One year,Yes,,Credit card,Yes
+TEST-0220,65.0,75.84,4929.6,Month-to-month,No,Fiber optic,Electronic check,No
+TEST-0221,10.0,65.4,654.0,Month-to-month,Yes,DSL,Credit card,Yes
+TEST-0222,33.0,72.42,,Month-to-month,No,,Bank transfer,No
+TEST-0223,51.0,36.92,1882.92,Month-to-month,,,Bank transfer,No
+TEST-0224,15.0,38.41,576.15,Two year,No,DSL,Electronic check,No
+TEST-0225,52.0,52.81,2746.12,,No,DSL,Electronic check,Yes
+TEST-0226,23.0,55.47,1275.81,One year,No,DSL,Credit card,No
+TEST-0227,59.0,67.79,3999.61,Month-to-month,No,Fiber optic,Electronic check,No
+TEST-0228,42.0,86.1,3616.2,Month-to-month,,None,Bank transfer,Yes
+TEST-0229,40.0,88.46,3538.4,Month-to-month,No,Fiber optic,Electronic check,Yes
+TEST-0230,13.0,66.18,860.34,Month-to-month,No,DSL,Credit card,No
+TEST-0231,34.0,65.88,2239.92,Two year,No,None,Bank transfer,Yes
+TEST-0232,62.0,46.76,,Two year,No,DSL,Bank transfer,No
+TEST-0233,2.0,83.83,167.66,One year,No,None,Bank transfer,Yes
+TEST-0234,,56.7,3118.5,Month-to-month,No,DSL,Electronic check,Yes
+TEST-0235,36.0,28.61,,Month-to-month,Yes,Fiber optic,Bank transfer,No
+TEST-0236,52.0,66.84,3475.68,Two year,No,None,,No
+TEST-0237,1480.0,72.41,3475.68,Month-to-month,Yes,DSL,Electronic check,Yes
+TEST-0238,32.0,47.56,1521.92,,No,Fiber optic,Credit card,No
+TEST-0239,23.0,82.25,1891.75,Month-to-month,Yes,None,Credit card,No
+TEST-0240,46.0,81.58,3752.68,One year,No,DSL,Credit card,No
+TEST-0241,11.0,95.2,1047.2,One year,No,DSL,Electronic check,Yes
+TEST-0242,43.0,89.79,3860.97,One year,Yes,Fiber optic,Credit card,No
+TEST-0243,7.0,90.24,631.68,One year,Yes,DSL,,Yes
+TEST-0244,1470.0,56.62,2661.14,Month-to-month,Yes,DSL,Electronic check,No
+TEST-0245,46.0,,4772.04,,No,Fiber optic,Bank transfer,Yes
+TEST-0246,7.0,79.91,559.37,,Yes,,,No
+TEST-0247,55.0,68.14,3747.7,One year,Yes,DSL,Bank transfer,No
+TEST-0248,30.0,87.6,,Month-to-month,Yes,DSL,Electronic check,Yes
+TEST-0249,57.0,61.07,3480.99,Two year,No,Fiber optic,Bank transfer,No
+TEST-0250,3.0,76.27,228.81,Month-to-month,Yes,Fiber optic,Credit card,Yes
+TEST-0251,1130.0,,1282.71,Month-to-month,Yes,,Electronic check,Yes
+TEST-0252,36.0,113.64,4091.04,Month-to-month,,Fiber optic,Electronic check,No
+TEST-0253,14.0,117.11,1639.54,Month-to-month,No,None,Bank transfer,Yes
+TEST-0254,24.0,75.36,1808.64,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0255,,77.03,3697.44,One year,Yes,,Electronic check,No
+TEST-0256,11.0,104.99,,Month-to-month,No,None,Credit card,Yes
+TEST-0257,49.0,56.45,,Two year,Yes,Fiber optic,Credit card,No
+TEST-0258,8.0,108.74,869.92,Month-to-month,No,DSL,Electronic check,Yes
+TEST-0259,13.0,74.41,967.33,,No,DSL,Credit card,No
+TEST-0260,,36.59,1573.37,Month-to-month,Yes,,Bank transfer,No
+TEST-0261,,32.21,1868.18,One year,No,,Bank transfer,No
+TEST-0262,13.0,109.2,1419.6,One year,No,DSL,Bank transfer,No
+TEST-0263,,,672.32,Month-to-month,Yes,DSL,,Yes
+TEST-0264,67.0,53.06,3555.02,Two year,Yes,Fiber optic,Electronic check,No
+TEST-0265,72.0,,4205.52,Month-to-month,Yes,Fiber optic,Credit card,Yes
+TEST-0266,42.0,42.3,18766.0,Month-to-month,,Fiber optic,Electronic check,No
+TEST-0267,33.0,56.39,1860.87,One year,No,DSL,,No
+TEST-0268,25.0,99.27,2481.75,Two year,Yes,DSL,Electronic check,No
+TEST-0269,45.0,26.47,1191.15,Month-to-month,No,Fiber optic,,No
+TEST-0270,43.0,107.72,4631.96,Month-to-month,No,DSL,,No
+TEST-0271,22.0,110.65,2434.3,Two year,No,Fiber optic,Electronic check,Yes
+TEST-0272,2.0,62.23,124.46,One year,No,DSL,Bank transfer,No
+TEST-0273,11.0,40.36,443.96,,Yes,DSL,Electronic check,No
+TEST-0274,70.0,85.08,5955.6,Month-to-month,Yes,DSL,,Yes
+TEST-0275,31.0,36.97,1146.07,,Yes,Fiber optic,,No
+TEST-0276,35.0,61.49,,,No,,Electronic check,Yes
+TEST-0277,34.0,120.84,4108.56,Two year,No,Fiber optic,Credit card,Yes
+TEST-0278,57.0,,7099.35,,No,DSL,Bank transfer,Yes
+TEST-0279,5.0,102.21,511.05,One year,No,Fiber optic,Electronic check,Yes
+TEST-0280,6.0,56.1,336.6,Month-to-month,No,,,Yes
+TEST-0281,20.0,,,One year,No,DSL,Bank transfer,Yes
+TEST-0282,,95.54,3439.44,One year,No,Fiber optic,Credit card,Yes
+TEST-0283,49.0,63.78,3125.22,Month-to-month,No,DSL,Credit card,No
+TEST-0284,,89.09,3207.24,Two year,Yes,Fiber optic,,No
+TEST-0285,32.0,26.07,834.24,Month-to-month,No,DSL,Bank transfer,Yes
+TEST-0286,68.0,45.91,3121.88,One year,No,Fiber optic,Credit card,No
+TEST-0287,12.0,77.51,930.12,Month-to-month,Yes,None,Credit card,No
+TEST-0288,42.0,41.38,1737.96,Month-to-month,Yes,DSL,Electronic check,No
+TEST-0289,,41.59,1663.6,Month-to-month,Yes,Fiber optic,Electronic check,No
+TEST-0290,35.0,108.63,3802.05,Month-to-month,No,Fiber optic,Credit card,Yes
+TEST-0291,59.0,123.91,,Month-to-month,Yes,DSL,Electronic check,No
+TEST-0292,20.0,80.6,,,No,Fiber optic,Bank transfer,Yes
+TEST-0293,69.0,,,One year,No,Fiber optic,Bank transfer,No
+TEST-0294,24.0,124.03,2976.72,One year,No,None,Electronic check,No
+TEST-0295,40.0,39.16,1566.4,Month-to-month,No,None,Credit card,No
+TEST-0296,38.0,69.82,2653.16,Month-to-month,No,DSL,Electronic check,No
+TEST-0297,62.0,64.26,3984.12,Month-to-month,No,Fiber optic,Credit card,No
+TEST-0298,32.0,33.0,1056.0,One year,Yes,Fiber optic,Electronic check,No
+TEST-0299,21.0,100.53,2111.13,Two year,No,DSL,Credit card,No
+TEST-0300,,68.38,136.76,Month-to-month,,DSL,Credit card,Yes
+TEST-0301,27.0,,1942.11,One year,No,None,Credit card,No
+TEST-0302,60.0,40.07,2404.2,Month-to-month,No,DSL,Credit card,No
+TEST-0303,1.0,43.09,43.09,,No,Fiber optic,Electronic check,Yes
+TEST-0304,65.0,115.71,7521.15,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0305,40.0,,,Month-to-month,,DSL,Bank transfer,Yes
+TEST-0306,,48.29,531.19,One year,Yes,Fiber optic,,Yes
+TEST-0307,,54.21,1192.62,Two year,Yes,None,Credit card,No
+TEST-0308,,74.02,2960.8,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0309,23.0,83.64,1923.72,Month-to-month,Yes,,Credit card,Yes
+TEST-0310,,74.33,594.64,One year,Yes,DSL,Bank transfer,Yes
+TEST-0311,48.0,33.41,1603.68,Two year,Yes,None,Electronic check,Yes
+TEST-0312,49.0,49.37,2419.13,One year,Yes,,Electronic check,No
+TEST-0313,9.0,109.36,984.24,Month-to-month,Yes,Fiber optic,Credit card,Yes
+TEST-0314,21.0,,1863.96,One year,Yes,DSL,Credit card,Yes
+TEST-0315,18.0,89.91,,Month-to-month,Yes,Fiber optic,Bank transfer,Yes
+TEST-0316,,92.02,4416.96,,No,None,Electronic check,No
+TEST-0317,53.0,101.29,5368.37,Month-to-month,,Fiber optic,Bank transfer,Yes
+TEST-0318,53.0,30.81,1632.93,One year,No,None,Electronic check,No
+TEST-0319,,61.66,4192.88,Month-to-month,No,DSL,Credit card,No
+TEST-0320,56.0,78.95,4421.2,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0321,,58.85,1412.4,Two year,,None,Credit card,Yes
+TEST-0322,8.0,109.45,875.6,One year,No,Fiber optic,Bank transfer,Yes
+TEST-0323,45.0,73.26,3296.7,Month-to-month,No,DSL,Bank transfer,Yes
+TEST-0324,66.0,,,Two year,,None,Bank transfer,No
+TEST-0325,71.0,110.2,7824.2,Two year,No,DSL,Credit card,No
+TEST-0326,17.0,75.48,1283.16,Month-to-month,No,Fiber optic,Credit card,Yes
+TEST-0327,1180.0,115.96,,Month-to-month,Yes,None,Electronic check,Yes
+TEST-0328,3.0,83.71,251.13,Month-to-month,Yes,DSL,Credit card,Yes
+TEST-0329,11.0,110.03,1210.33,One year,Yes,DSL,Bank transfer,No
+TEST-0330,40.0,59.06,2362.4,Month-to-month,Yes,DSL,Credit card,No
+TEST-0331,40.0,74.88,2995.2,Month-to-month,Yes,DSL,Credit card,Yes
+TEST-0332,27.0,78.14,2109.78,Two year,No,DSL,Electronic check,Yes
+TEST-0333,,35.5,,Two year,No,Fiber optic,Credit card,No
+TEST-0334,60.0,64.86,3891.6,Two year,No,DSL,Electronic check,No
+TEST-0335,34.0,116.73,3968.82,Two year,Yes,Fiber optic,Bank transfer,No
+TEST-0336,59.0,88.08,,One year,Yes,,Credit card,No
+TEST-0337,70.0,42.75,,,No,DSL,Electronic check,No
+TEST-0338,23.0,,,,No,DSL,Electronic check,Yes
+TEST-0339,15.0,44.16,662.4,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0340,69.0,27.48,1896.12,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0341,46.0,117.75,5416.5,Month-to-month,No,DSL,Bank transfer,No
+TEST-0342,21.0,69.82,1466.22,One year,,None,Electronic check,Yes
+TEST-0343,45.0,55.75,2508.75,Month-to-month,Yes,Fiber optic,Electronic check,No
+TEST-0344,38.0,84.85,3224.3,Month-to-month,No,DSL,Electronic check,Yes
+TEST-0345,66.0,25.73,1698.18,One year,Yes,None,Bank transfer,No
+TEST-0346,19.0,52.8,1003.2,Month-to-month,,DSL,Bank transfer,No
+TEST-0347,72.0,95.3,6861.6,Month-to-month,No,DSL,Bank transfer,Yes
+TEST-0348,68.0,88.38,6009.84,Two year,No,Fiber optic,Electronic check,Yes
+TEST-0349,14.0,123.18,1724.52,Two year,Yes,DSL,Electronic check,No
+TEST-0350,12.0,87.04,1044.48,Month-to-month,No,DSL,Bank transfer,Yes
+TEST-0351,,72.75,2837.25,Month-to-month,Yes,Fiber optic,Bank transfer,Yes
+TEST-0352,4.0,101.14,,Month-to-month,No,DSL,Bank transfer,Yes
+TEST-0353,,115.33,2537.26,One year,Yes,,Electronic check,No
+TEST-0354,32.0,97.07,,Two year,Yes,None,Electronic check,Yes
+TEST-0355,70.0,121.32,8492.4,,No,,Electronic check,No
+TEST-0356,72.0,103.2,7430.4,One year,No,Fiber optic,Bank transfer,No
+TEST-0357,11.0,111.68,1228.48,Month-to-month,Yes,Fiber optic,Bank transfer,Yes
+TEST-0358,65.0,36.41,2366.65,Month-to-month,No,None,Credit card,No
+TEST-0359,7.0,98.24,687.68,,No,DSL,Electronic check,Yes
+TEST-0360,54.0,,3726.54,Month-to-month,No,DSL,Bank transfer,No
+TEST-0361,61.0,80.31,4898.91,Month-to-month,No,Fiber optic,Electronic check,Yes
+TEST-0362,65.0,,5876.65,Month-to-month,,,Bank transfer,No
+TEST-0363,17.0,121.98,2073.66,One year,Yes,DSL,Bank transfer,Yes
+TEST-0364,65.0,123.46,8024.9,Two year,No,Fiber optic,Bank transfer,Yes
+TEST-0365,9.0,53.82,484.38,Two year,Yes,DSL,Bank transfer,No
+TEST-0366,38.0,98.38,3738.44,Month-to-month,No,None,Credit card,Yes
+TEST-0367,34.0,100.0,35000.0,Month-to-month,No,DSL,Credit card,Yes
+TEST-0368,23.0,59.65,1371.95,One year,No,DSL,Electronic check,No
+TEST-0369,2.0,37.39,74.78,Month-to-month,Yes,DSL,Bank transfer,No
+TEST-0370,56.0,29.09,1629.04,Two year,No,DSL,Bank transfer,Yes
+TEST-0371,25.0,102.73,2568.25,One year,No,DSL,Electronic check,Yes
+TEST-0372,,73.97,3550.56,Month-to-month,No,DSL,,Yes
+TEST-0373,30.0,123.55,3706.5,Two year,,DSL,Electronic check,Yes
+TEST-0374,27.0,71.5,1930.5,Month-to-month,No,DSL,Credit card,Yes
+TEST-0375,64.0,122.79,7858.56,Month-to-month,No,DSL,Electronic check,Yes
+TEST-0376,7.0,66.16,463.12,One year,Yes,DSL,Credit card,Yes
+TEST-0377,,,5635.98,Month-to-month,No,DSL,Credit card,Yes
+TEST-0378,54.0,33.48,1807.92,One year,No,DSL,Credit card,No
+TEST-0379,28.0,,2255.4,One year,No,DSL,Bank transfer,No
+TEST-0380,19.0,105.21,,Two year,No,DSL,Bank transfer,Yes
+TEST-0381,1.0,117.47,117.47,Two year,No,DSL,Credit card,Yes
+TEST-0382,68.0,107.26,7293.68,Month-to-month,Yes,Fiber optic,Bank transfer,Yes
+TEST-0383,69.0,28.7,1980.3,Month-to-month,Yes,None,Credit card,No
+TEST-0384,18.0,62.27,1120.86,One year,Yes,None,Electronic check,No
+TEST-0385,3.0,29.87,89.61,Two year,Yes,Fiber optic,Electronic check,No
+TEST-0386,9.0,,323.37,Month-to-month,No,,Electronic check,Yes
+TEST-0387,5.0,92.53,462.65,Month-to-month,,DSL,Bank transfer,Yes
+TEST-0388,60.0,96.33,5779.8,Month-to-month,Yes,Fiber optic,Credit card,No
+TEST-0389,65.0,102.37,6654.05,Month-to-month,No,Fiber optic,Credit card,Yes
+TEST-0390,12.0,111.55,1338.6,One year,Yes,,Credit card,Yes
+TEST-0391,54.0,98.94,5342.76,Month-to-month,Yes,None,Bank transfer,Yes
+TEST-0392,13.0,2050.9,1366.17,One year,No,Fiber optic,Credit card,No
+TEST-0393,27.0,29.9,807.3,Two year,No,Fiber optic,Electronic check,No
+TEST-0394,,48.45,2131.8,Two year,No,Fiber optic,Electronic check,No
+TEST-0395,52.0,87.19,4533.88,Month-to-month,No,,Credit card,No
+TEST-0396,63.0,110.81,6981.03,Month-to-month,No,None,Credit card,Yes
+TEST-0397,,25.45,101.8,One year,No,DSL,Bank transfer,No
+TEST-0398,1150.0,76.46,1146.9,Two year,Yes,None,Credit card,Yes
+TEST-0399,21.0,92.73,1947.33,Month-to-month,Yes,Fiber optic,Bank transfer,Yes
+TEST-0400,23.0,27.96,643.08,Two year,,,Credit card,No
+TEST-0401,,65.14,4690.08,Month-to-month,No,Fiber optic,Credit card,No
+TEST-0402,56.0,114.56,6415.36,Two year,No,,Credit card,No
+TEST-0403,24.0,92.16,,Month-to-month,No,Fiber optic,,Yes
+TEST-0404,70.0,48.77,3413.9,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0405,36.0,110.28,3970.08,Month-to-month,Yes,Fiber optic,Electronic check,Yes
+TEST-0406,37.0,1598.0,2212.6,Month-to-month,No,None,Credit card,No
+TEST-0407,32.0,110.33,3530.56,Month-to-month,No,DSL,Electronic check,No
+TEST-0408,11.0,54.89,603.79,Month-to-month,Yes,DSL,Bank transfer,Yes
+TEST-0409,68.0,84.03,5714.04,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0410,2.0,64.69,129.38,One year,No,DSL,Credit card,Yes
+TEST-0411,13.0,52.48,682.24,Month-to-month,No,Fiber optic,,No
+TEST-0412,17.0,113.66,,One year,Yes,DSL,Credit card,Yes
+TEST-0413,21.0,43.76,918.96,Two year,Yes,DSL,Electronic check,No
+TEST-0414,,33.48,334.8,Month-to-month,No,Fiber optic,Credit card,No
+TEST-0415,2.0,59.19,118.38,Month-to-month,Yes,None,Bank transfer,Yes
+TEST-0416,49.0,96.76,4741.24,Two year,Yes,DSL,Electronic check,Yes
+TEST-0417,70.0,105.74,7401.8,Two year,,None,Electronic check,No
+TEST-0418,9.0,124.87,,Month-to-month,No,Fiber optic,Electronic check,Yes
+TEST-0419,,54.64,,Two year,No,DSL,Bank transfer,Yes
+TEST-0420,37.0,65.79,2434.23,Month-to-month,Yes,Fiber optic,Credit card,No
+TEST-0421,67.0,38.68,2591.56,Month-to-month,No,Fiber optic,Bank transfer,No
+TEST-0422,50.0,82.49,4124.5,One year,Yes,,Bank transfer,Yes
+TEST-0423,56.0,124.76,6986.56,Month-to-month,Yes,Fiber optic,Credit card,Yes
+TEST-0424,42.0,95.09,3993.78,One year,,DSL,Bank transfer,No
+TEST-0425,31.0,84.52,2620.12,Month-to-month,Yes,DSL,,Yes
+TEST-0426,15.0,64.24,963.6,One year,Yes,Fiber optic,,No
+TEST-0427,,116.53,7341.39,Month-to-month,Yes,Fiber optic,Credit card,No
+TEST-0428,58.0,74.69,4332.02,Month-to-month,No,Fiber optic,Credit card,No
+TEST-0429,2.0,38.44,1768.8,Month-to-month,Yes,DSL,Electronic check,Yes
+TEST-0430,52.0,61.54,,Month-to-month,No,,Electronic check,No
+TEST-0431,7.0,31.72,222.04,One year,Yes,Fiber optic,Electronic check,No
+TEST-0432,54.0,45.2,2440.8,Month-to-month,Yes,None,Bank transfer,No
+TEST-0433,60.0,26.77,1606.2,Month-to-month,Yes,Fiber optic,Bank transfer,No
+TEST-0434,10.0,,703.3,Month-to-month,No,DSL,Bank transfer,No
+TEST-0435,,1884.5,2830.4,Month-to-month,No,Fiber optic,Credit card,Yes
+TEST-0436,9.0,59.33,533.97,Two year,,DSL,Credit card,Yes
+TEST-0437,41.0,67.04,2748.64,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0438,67.0,120.92,8101.64,Two year,No,Fiber optic,Credit card,Yes
+TEST-0439,,100.2,601.2,Month-to-month,No,DSL,Electronic check,Yes
+TEST-0440,29.0,,2293.61,One year,No,None,Credit card,Yes
+TEST-0441,71.0,,,Month-to-month,Yes,DSL,Bank transfer,No
+TEST-0442,22.0,114.7,2523.4,,Yes,Fiber optic,Credit card,Yes
+TEST-0443,,48.51,485.1,Two year,No,Fiber optic,Bank transfer,No
+TEST-0444,36.0,57.53,2071.08,Two year,Yes,DSL,Bank transfer,Yes
+TEST-0445,37.0,115.91,4288.67,Two year,Yes,,Electronic check,Yes
+TEST-0446,48.0,77.95,3741.6,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0447,23.0,99.23,2282.29,Month-to-month,No,,Credit card,Yes
+TEST-0448,69.0,,5800.83,One year,Yes,Fiber optic,Credit card,No
+TEST-0449,38.0,90.34,3432.92,Month-to-month,Yes,DSL,Electronic check,No
+TEST-0450,21.0,54.94,,One year,Yes,Fiber optic,Credit card,No
+TEST-0451,70.0,49.14,3439.8,One year,,DSL,Electronic check,No
+TEST-0452,67.0,57.25,3835.75,One year,Yes,None,Electronic check,No
+TEST-0453,,40.54,1459.44,Two year,No,None,Bank transfer,Yes
+TEST-0454,,112.43,224.86,One year,Yes,,Electronic check,No
+TEST-0455,43.0,,2292.76,Month-to-month,No,DSL,Credit card,No
+TEST-0456,40.0,81.15,3246.0,Month-to-month,Yes,Fiber optic,Electronic check,Yes
+TEST-0457,11.0,104.2,1146.2,One year,No,Fiber optic,Electronic check,Yes
+TEST-0458,46.0,103.38,4755.48,Month-to-month,No,,Credit card,Yes
+TEST-0459,,68.84,,Month-to-month,Yes,DSL,Bank transfer,No
+TEST-0460,8.0,72.63,581.04,Month-to-month,,DSL,Bank transfer,No
+TEST-0461,53.0,124.47,6596.91,One year,Yes,,Credit card,No
+TEST-0462,11.0,92.46,1017.06,Two year,No,Fiber optic,Credit card,No
+TEST-0463,,106.46,5748.84,One year,Yes,None,Bank transfer,Yes
+TEST-0464,31.0,115.26,3573.06,Month-to-month,Yes,Fiber optic,Electronic check,Yes
+TEST-0465,1.0,103.76,103.76,Month-to-month,,None,Bank transfer,Yes
+TEST-0466,70.0,,3046.4,,Yes,DSL,Electronic check,No
+TEST-0467,12.0,81.22,974.64,Month-to-month,No,DSL,Electronic check,Yes
+TEST-0468,43.0,35.19,1513.17,One year,Yes,None,Credit card,No
+TEST-0469,14.0,90.29,1264.06,,Yes,None,Electronic check,No
+TEST-0470,68.0,120.53,8196.04,Month-to-month,,DSL,Bank transfer,Yes
+TEST-0471,54.0,76.27,4118.58,Month-to-month,No,DSL,Bank transfer,Yes
+TEST-0472,58.0,68.3,3961.4,,,,Credit card,No
+TEST-0473,32.0,28.58,914.56,Two year,Yes,Fiber optic,Bank transfer,No
+TEST-0474,34.0,120.98,,One year,No,DSL,Bank transfer,No
+TEST-0475,46.0,,1623.8,Month-to-month,No,None,Bank transfer,No
+TEST-0476,57.0,29.11,1659.27,Two year,No,DSL,,No
+TEST-0477,61.0,,3026.21,Month-to-month,No,Fiber optic,Credit card,No
+TEST-0478,2.0,31.55,63.1,Month-to-month,Yes,DSL,Electronic check,No
+TEST-0479,48.0,70.51,3384.48,Two year,No,DSL,Bank transfer,No
+TEST-0480,8.0,76.61,612.88,Month-to-month,No,Fiber optic,Credit card,No
+TEST-0481,21.0,,1181.46,Month-to-month,,DSL,Bank transfer,No
+TEST-0482,60.0,30.1,1806.0,One year,,Fiber optic,Bank transfer,No
+TEST-0483,19.0,36.16,687.04,Month-to-month,Yes,DSL,Electronic check,Yes
+TEST-0484,58.0,63.45,3680.1,One year,No,None,Credit card,No
+TEST-0485,34.0,31.05,1055.7,Month-to-month,Yes,Fiber optic,Electronic check,Yes
+TEST-0486,17.0,,1611.94,Month-to-month,Yes,None,Electronic check,Yes
+TEST-0487,25.0,45.7,1142.5,Month-to-month,Yes,,Bank transfer,Yes
+TEST-0488,39.0,1552.1,2153.19,Month-to-month,No,DSL,Bank transfer,No
+TEST-0489,1560.0,64.41,3606.96,Month-to-month,No,DSL,,Yes
+TEST-0490,44.0,66.66,2933.04,Month-to-month,Yes,Fiber optic,Bank transfer,No
+TEST-0491,68.0,25.17,1711.56,,No,DSL,Credit card,No
+TEST-0492,,36.21,2281.23,Month-to-month,No,DSL,Credit card,No
+TEST-0493,55.0,,6120.4,Month-to-month,No,DSL,Bank transfer,Yes
+TEST-0494,44.0,25.12,1105.28,Month-to-month,Yes,DSL,Credit card,No
+TEST-0495,21.0,75.82,1592.22,Month-to-month,Yes,DSL,Credit card,Yes
+TEST-0496,30.0,,2218.5,Month-to-month,Yes,DSL,,Yes
+TEST-0497,9.0,,524.79,One year,Yes,DSL,Bank transfer,No
+TEST-0498,27.0,68.13,1839.51,Month-to-month,No,Fiber optic,Bank transfer,Yes
+TEST-0499,67.0,103.06,6905.02,Two year,,DSL,Bank transfer,No
+TEST-0500,31.0,109.12,3382.72,Two year,No,DSL,Credit card,Yes
+TEST-0362,65.0,,5876.65,Month-to-month,,,Bank transfer,No
+TEST-0074,10.0,78.54,785.4,One year,Yes,Fiber optic,Bank transfer,No
+TEST-0375,64.0,122.79,7858.56,Month-to-month,No,DSL,Electronic check,Yes
+TEST-0156,48.0,,,One year,,Fiber optic,,No
+TEST-0105,58.0,71.6,4152.8,Month-to-month,Yes,Fiber optic,Electronic check,Yes
+TEST-0395,52.0,87.19,4533.88,Month-to-month,No,,Credit card,No
+TEST-0378,54.0,33.48,1807.92,One year,No,DSL,Credit card,No
+TEST-0125,1620.0,40.76,2527.12,One year,Yes,,,No
+TEST-0069,6.0,54.69,328.14,One year,Yes,Fiber optic,Electronic check,No
+TEST-0451,70.0,49.14,3439.8,One year,,DSL,Electronic check,No
+TEST-0010,7.0,84.44,591.08,Month-to-month,Yes,None,Bank transfer,Yes
+TEST-0195,70.0,52.08,3645.6,Month-to-month,No,Fiber optic,,No
